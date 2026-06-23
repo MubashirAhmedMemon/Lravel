@@ -1,0 +1,1 @@
+<img src="{{ asset('build/assets/images/Bigfinity---Logo.png') }}" class="h-10" style="width:30%; margin: 0 auto;" alt="Bigfinity Logo">
